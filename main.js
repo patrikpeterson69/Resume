@@ -213,7 +213,7 @@ function renderContact(app) {
   const cards = [
     { icon: "✉️", label: "E-post", value: contact.email, href: `mailto:${contact.email}` },
     { icon: "📱", label: "Telefon", value: contact.phone, href: `tel:${contact.phone.replace(/\s/g, "")}` },
-    { icon: "💼", label: "LinkedIn", value: "patrikpeterson-516058210", href: contact.linkedin, external: true },
+    { icon: "💼", label: "LinkedIn", value: "patrik-peterson-516058210/", href: contact.linkedin, external: true },
     { icon: "🐙", label: "GitHub", value: "patrikpeterson69", href: contact.github, external: true },
   ];
 
@@ -249,8 +249,8 @@ function render() {
   renderHero(app);
   renderAbout(app);
   renderAchievements(app);
-  renderExperience(app);
   renderEducation(app);
+  renderExperience(app);
   renderSkills(app);
   renderInterests(app);
   renderContact(app);

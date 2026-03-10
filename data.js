@@ -10,7 +10,7 @@ const cvData = {
   contact: {
     email: "patrikanderspeterson@gmail.com",
     phone: "0725 10 94 21",
-    linkedin: "https://www.linkedin.com/in/patrikpeterson-516058210/",
+    linkedin: "https://www.linkedin.com/in/patrik-peterson-516058210/",
     github: "https://github.com/patrikpeterson69",
   },
 
